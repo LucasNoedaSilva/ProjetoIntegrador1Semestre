@@ -1,14 +1,15 @@
-# 📌 **Repositório:** Projeto Integrador — 1º Semestre
-## 👋 Olá! Eu sou o Lucas
+# 👋 Olá! Eu sou o Lucas
 
-### 🎓 Curso: Sistemas para Internet
+### 🎓 Estudante de Sistemas para Internet
 ### 🏫 Centro Universitário Santo Amaro
 
-**💻 Analista de Dados | 💻 Desenvolvedor Web | 🚀 Desenvolvedor em formação**
+**💻 Desenvolvimento Web | 📊 Análise de Dados | 🚀 Tecnologia e Inovação**
 
-Sou apaixonado por **tecnologia, programação e desenvolvimento de soluções que resolvem problemas reais**.
+Sou estudante de **Sistemas para Internet**, apaixonado por tecnologia, programação e desenvolvimento de soluções que resolvem problemas reais.
 
-Busco constantemente aprimorar minhas habilidades técnicas, explorar novas ferramentas e transformar conhecimentos acadêmicos em **projetos práticos e funcionais**.
+Tenho interesse em **desenvolvimento de software, aplicações web e análise de dados**, buscando constantemente aprimorar minhas habilidades técnicas e transformar conhecimentos acadêmicos em projetos práticos.
+
+Acredito que a tecnologia é uma ferramenta poderosa para solucionar problemas, otimizar processos e criar experiências que geram valor.
 
 ---
 
@@ -16,59 +17,64 @@ Busco constantemente aprimorar minhas habilidades técnicas, explorar novas ferr
 
 ### 🎮 PlayCloud
 
-O **PlayCloud** faz parte do meu **Projeto Integrador do 1º semestre**, desenvolvido durante minha formação em **Sistemas para Internet no Centro Universitário Santo Amaro**.
+O **PlayCloud** é um projeto desenvolvido como parte do **Projeto Integrador do 1º semestre** do curso de Sistemas para Internet, no Centro Universitário Santo Amaro.
 
-O projeto representa uma oportunidade de colocar em prática os conhecimentos adquiridos ao longo da graduação, explorando conceitos de:
+O projeto tem como objetivo aplicar, na prática, os conhecimentos adquiridos durante a graduação, proporcionando experiência com desenvolvimento de software, organização de código e resolução de problemas.
 
-- 💻 Desenvolvimento de software
-- 🧠 Lógica de programação
-- 🗂️ Organização e estruturação de projetos
-- 🔧 Versionamento de código
-- 🤝 Desenvolvimento colaborativo
-- 🛠️ Resolução de problemas
+### 🎯 Objetivos do projeto
 
----
+- Aplicar conceitos de lógica de programação;
+- Desenvolver habilidades práticas em desenvolvimento de software;
+- Trabalhar com organização e estruturação de projetos;
+- Exercitar a resolução de problemas;
+- Desenvolver habilidades de colaboração em equipe;
+- Aplicar conceitos de versionamento de código;
+- Transformar conhecimentos acadêmicos em uma solução funcional.
 
-## 🎯 Objetivos do projeto
+### 🛠️ Tecnologias utilizadas
 
-O desenvolvimento do projeto tem como principais objetivos:
-
-- Aplicar os conhecimentos adquiridos durante a graduação;
-- Desenvolver habilidades práticas em programação;
-- Exercitar a lógica computacional e a resolução de problemas;
-- Aprimorar a organização e estruturação de projetos de software;
-- Adquirir experiência com desenvolvimento colaborativo;
-- Praticar o uso de ferramentas de versionamento de código;
-- Transformar conhecimentos acadêmicos em uma solução prática.
+As tecnologias e ferramentas utilizadas no desenvolvimento do projeto serão apresentadas conforme sua aplicação efetiva.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## 💻 Conhecimentos e ferramentas
 
-Estou em constante evolução e busco aprimorar meus conhecimentos em tecnologias voltadas ao **desenvolvimento de software** e à **análise de dados**.
+Estou em constante desenvolvimento técnico, explorando tecnologias e ferramentas voltadas à programação, desenvolvimento web e análise de dados.
 
 | Área | Conhecimentos |
 |---|---|
-| 💻 **Programação** | Lógica de programação e desenvolvimento de aplicações |
-| 🗄️ **Dados** | Análise, organização e interpretação de informações |
-| 🔧 **Versionamento** | Git e GitHub |
-| 📚 **Desenvolvimento** | Boas práticas de programação e organização de código |
+| 💻 Programação | Lógica de programação |
+| 🌐 Desenvolvimento Web | Fundamentos de desenvolvimento de aplicações |
+| 📊 Análise de Dados | Organização e interpretação de informações |
+| 🔧 Versionamento | Git e GitHub |
+| 🗂️ Desenvolvimento | Estruturação de projetos e boas práticas de código |
 
 ---
 
 ## 📚 Atualmente estudando
 
 - 📊 Análise de dados e interpretação de informações;
-- 💻 Desenvolvimento de software e novas tecnologias;
-- 🧠 Arquitetura de software e boas práticas de programação;
-- 🚀 Desenvolvimento de projetos acadêmicos e pessoais;
-- 🤝 Colaboração em equipe e compartilhamento de conhecimento.
+- 💻 Desenvolvimento de software e aplicações web;
+- 🧠 Lógica de programação e algoritmos;
+- 🗄️ Banco de dados e linguagem SQL;
+- 🏗️ Arquitetura de software e boas práticas de desenvolvimento;
+- 🔧 Ferramentas de versionamento e colaboração.
+
+---
+
+## 🎯 Objetivos profissionais
+
+Meu objetivo é construir uma carreira na área de tecnologia, desenvolvendo uma base técnica sólida e adquirindo experiência por meio de projetos acadêmicos, pessoais e colaborativos.
+
+Busco evoluir continuamente nas áreas de desenvolvimento de software e análise de dados, aprimorando minha capacidade de transformar problemas em soluções eficientes.
 
 ---
 
 ## 📈 Em constante evolução
 
-Meu objetivo é continuar desenvolvendo minhas habilidades por meio de **projetos práticos, estudos e experiências colaborativas**, construindo gradualmente uma base sólida para atuar profissionalmente na área de tecnologia.
+Acredito que o aprendizado na tecnologia é um processo contínuo.
+
+Por isso, busco colocar em prática os conhecimentos adquiridos, desenvolver projetos, explorar novas ferramentas e compartilhar minha evolução profissional.
 
 > **Aprender → Praticar → Desenvolver → Evoluir 🚀**
 
@@ -94,4 +100,4 @@ Meu objetivo é continuar desenvolvendo minhas habilidades por meio de **projeto
 
 **Sempre aprendendo, desenvolvendo e evoluindo.**
 
-</div>ß
+</div>
